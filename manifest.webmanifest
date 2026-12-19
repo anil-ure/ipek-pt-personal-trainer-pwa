@@ -1,0 +1,17 @@
+{
+  "name": "İpek PT",
+  "short_name": "İpek PT",
+  "description": "Kişisel antrenör uygulaması: program, mesaj, gelişim, su ve beslenme takibi",
+  "start_url": "app.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#24315e",
+  "lang": "tr",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
